@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 620px;
+    display: inline-block;
+    padding: 0;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #ffe9f1;
+  }
+  .wrap {
+    padding: 26px;
+    background: linear-gradient(135deg, #ffd9e6 0%, #d9e8ff 100%);
+  }
+  .card {
+    background: #fff;
+    border-radius: 22px;
+    padding: 34px 40px 30px;
+    box-shadow: 0 10px 26px rgba(90, 60, 110, .14);
+    text-align: center;
+  }
+  .main {
+    font-size: 54px;
+    font-weight: 800;
+    color: #1f1f1f;
+    letter-spacing: 2px;
+    line-height: 1.25;
+  }
+  .sub {
+    margin-top: 16px;
+    font-size: 25px;
+    color: #6b6b6b;
+    line-height: 1.4;
+  }
+  .who {
+    margin-top: 14px;
+    font-size: 20px;
+    color: #b9b9b9;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="main">{{main}}</div>
+      {{if sub}}<div class="sub">{{sub}}</div>{{/if}}
+      {{if who}}<div class="who">{{who}}</div>{{/if}}
+    </div>
+  </div>
+</body>
+</html>

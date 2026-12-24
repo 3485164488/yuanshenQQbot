@@ -1,0 +1,1266 @@
+{
+ "updated": "2026-12-24T03:18:21.763Z",
+ "count": 140,
+ "list": [
+  {
+   "name": "达妮卡",
+   "contentId": 510525,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "双手剑",
+   "region": "至冬",
+   "title": "冬宫侍影·达妮卡"
+  },
+  {
+   "name": "安娜丝塔夏",
+   "contentId": 510526,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "弓",
+   "region": "至冬",
+   "title": "霜冕昭苏 · 安娜丝塔夏"
+  },
+  {
+   "name": "兹白",
+   "contentId": 507503,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "单手剑",
+   "region": "璃月港",
+   "title": "驹隙隐泉 · 兹白"
+  },
+  {
+   "name": "莉奈娅",
+   "contentId": 508198,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "弓",
+   "region": "至冬",
+   "title": "博闻异旅 · 莉奈娅"
+  },
+  {
+   "name": "米提亚",
+   "contentId": 510137,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "法器",
+   "region": "至冬",
+   "title": "列律名虚 · 米提亚"
+  },
+  {
+   "name": "芙宁娜",
+   "contentId": 500291,
+   "star": "五星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "枫丹廷",
+   "title": "芙宁娜"
+  },
+  {
+   "name": "瓦列里",
+   "contentId": 510136,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "单手剑",
+   "region": "至冬",
+   "title": "霆骇军垒 · 瓦列里"
+  },
+  {
+   "name": "丝柯克",
+   "contentId": 505417,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "纳塔",
+   "title": "虚渊暗星 · 丝柯克"
+  },
+  {
+   "name": "爱可菲",
+   "contentId": 504976,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "长柄武器",
+   "region": "枫丹廷",
+   "title": "明绚千韵 · 爱可菲"
+  },
+  {
+   "name": "薇斯纳",
+   "contentId": 509803,
+   "star": "五星",
+   "element": "风",
+   "weapon": "单手剑",
+   "region": "至冬",
+   "title": "雪宴之锋 · 薇斯纳"
+  },
+  {
+   "name": "沃雅妮莎",
+   "contentId": 509804,
+   "star": "五星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "至冬",
+   "title": "幽歌萦渊 · 沃雅妮莎"
+  },
+  {
+   "name": "伊涅芙",
+   "contentId": 505631,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "长柄武器",
+   "region": "至冬",
+   "title": "白铁锻身，赤心铸魂"
+  },
+  {
+   "name": "菲林斯",
+   "contentId": 505971,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "长柄武器",
+   "region": "至冬",
+   "title": "诡灯陌影 · 菲林斯"
+  },
+  {
+   "name": "奥黛塔",
+   "contentId": 509103,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "至冬",
+   "title": "翾风回雪 · 奥黛塔"
+  },
+  {
+   "name": "阿蕾奇诺",
+   "contentId": 501157,
+   "star": "五星",
+   "element": "火",
+   "weapon": "长柄武器",
+   "region": "至冬",
+   "title": "阿蕾奇诺"
+  },
+  {
+   "name": "旅行者·冰",
+   "contentId": 509226,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·冰",
+   "contentId": 509225,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "阿罗夏",
+   "contentId": 509104,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "长柄武器",
+   "region": "至冬",
+   "title": "疾掠弋缇 · 阿罗夏"
+  },
+  {
+   "name": "哥伦比娅",
+   "contentId": 507505,
+   "star": "五星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "至冬",
+   "title": "空月归乡 · 哥伦比娅·希珀塞莱尼娅"
+  },
+  {
+   "name": "雷电将军",
+   "contentId": 2404,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "长柄武器",
+   "region": "稻妻城",
+   "title": "雷电将军"
+  },
+  {
+   "name": "桑多涅",
+   "contentId": 508841,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "双手剑",
+   "region": "至冬",
+   "title": "镜水析谬 · 桑多涅"
+  },
+  {
+   "name": "茜特菈莉",
+   "contentId": 503612,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "法器",
+   "region": "纳塔",
+   "title": "白星黑曜 · 茜特菈莉"
+  },
+  {
+   "name": "八重神子",
+   "contentId": 3564,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "法器",
+   "region": "稻妻城",
+   "title": "八重神子"
+  },
+  {
+   "name": "莱欧斯利",
+   "contentId": 500286,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "法器",
+   "region": "枫丹廷",
+   "title": "莱欧斯利"
+  },
+  {
+   "name": "梦见月瑞希",
+   "contentId": 504440,
+   "star": "五星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "稻妻城",
+   "title": "绮梦缱绻 · 梦见月瑞希"
+  },
+  {
+   "name": "赛诺",
+   "contentId": 4780,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "长柄武器",
+   "region": "须弥城",
+   "title": "赛诺"
+  },
+  {
+   "name": "七七",
+   "contentId": 1056,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "璃月港",
+   "title": "「不卜庐」的采药姑娘，没有味觉，需要呵护。 "
+  },
+  {
+   "name": "洛恩",
+   "contentId": 508598,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "长柄武器",
+   "region": "蒙德城",
+   "title": "恣锐锋镞 · 洛恩"
+  },
+  {
+   "name": "玛薇卡",
+   "contentId": 503613,
+   "star": "五星",
+   "element": "火",
+   "weapon": "双手剑",
+   "region": "纳塔",
+   "title": "焚夜以炎 · 玛薇卡"
+  },
+  {
+   "name": "班尼特",
+   "contentId": 105,
+   "star": "四星",
+   "element": "火",
+   "weapon": "单手剑",
+   "region": "蒙德城",
+   "title": "蒙德城冒险家协会为数不多的年轻冒险家，一直被莫名的「不幸」所纠缠。他所创立的「班尼冒险团」，在「不幸」的影响下不断有成员长期告假,目前仅有团长一人在队活动，已处于解散边缘。但在班尼特诚恳地请求下，蒙德城冒险家协会接待员凯瑟琳小姐为他保留了「班尼冒险团」的编制，同时，也向他隐瞒了其他成员早已跳槽的事实。"
+  },
+  {
+   "name": "香菱",
+   "contentId": 112,
+   "star": "四星",
+   "element": "火",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "「万民堂」的新任大厨兼跑堂，对料理之道极具热情，最拿手的是麻辣菜肴，年纪尚轻，但厨艺精湛，在吃虎岩的老饕之中颇有名气。如果她邀请你进行新品试吃，大可放心品尝，绝不会辜负你的期待，真的。"
+  },
+  {
+   "name": "米卡",
+   "contentId": 6285,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "长柄武器",
+   "region": "蒙德城",
+   "title": "米卡"
+  },
+  {
+   "name": "迪奥娜",
+   "contentId": 1221,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "弓",
+   "region": "蒙德城",
+   "title": "遗传了稀薄的「非人」血统的少女，「猫尾酒馆」的超人气调酒师。"
+  },
+  {
+   "name": "尼可",
+   "contentId": 508596,
+   "star": "五星",
+   "element": "火",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "喧寂于心 · 尼可 "
+  },
+  {
+   "name": "杜林",
+   "contentId": 507241,
+   "star": "五星",
+   "element": "火",
+   "weapon": "单手剑",
+   "region": "蒙德城",
+   "title": "「不熄灭的火」 · 杜林"
+  },
+  {
+   "name": "布伦妮",
+   "contentId": 508597,
+   "star": "四星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "稚梦归心 · 布伦妮"
+  },
+  {
+   "name": "雷泽",
+   "contentId": 56,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "双手剑",
+   "region": "蒙德城",
+   "title": "在蒙德坊间的传闻里，有人说他是被狼收养的弃婴，有人说他是狼灵的化身…利爪与苍雷在飞驰，狼永远与荒野为伴。时至今日， 狼少年仍凭借他野兽般的直觉，在林间与狼群一起奔猎。"
+  },
+  {
+   "name": "菲谢尔",
+   "contentId": 382,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "弓",
+   "region": "蒙德城",
+   "title": "自称「断罪之皇女」，与名为奥兹的漆黑夜鸦同行的神秘少女。目前正以调查员身份供职于冒险家协会。\n通过自己的特殊能力加上奇妙的个性，还有本人不愿意承认的努力，菲谢尔成为了冒险家协会调查员中的新星，且成功赢得了大家的认可。"
+  },
+  {
+   "name": "菈乌玛",
+   "contentId": 505973,
+   "star": "五星",
+   "element": "草",
+   "weapon": "法器",
+   "region": "至冬",
+   "title": "永月的祀歌 · 菈乌玛"
+  },
+  {
+   "name": "奈芙尔",
+   "contentId": 506676,
+   "star": "五星",
+   "element": "草",
+   "weapon": "法器",
+   "region": "至冬",
+   "title": "湮沙的秘闻 · 奈芙尔"
+  },
+  {
+   "name": "艾梅莉埃",
+   "contentId": 501441,
+   "star": "五星",
+   "element": "草",
+   "weapon": "长柄武器",
+   "region": "枫丹廷",
+   "title": "千缕之踪 · 艾梅莉埃"
+  },
+  {
+   "name": "克洛琳德",
+   "contentId": 501213,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "单手剑",
+   "region": "枫丹廷",
+   "title": "秉烛狝影 · 克洛琳德"
+  },
+  {
+   "name": "希格雯",
+   "contentId": 501214,
+   "star": "五星",
+   "element": "水",
+   "weapon": "弓",
+   "region": "枫丹廷",
+   "title": "圣洁之灵，请听我愿，希格雯，美露莘，护士长"
+  },
+  {
+   "name": "娜维娅",
+   "contentId": 500419,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "双手剑",
+   "region": "枫丹廷",
+   "title": "娜维娅"
+  },
+  {
+   "name": "林尼",
+   "contentId": 6937,
+   "star": "五星",
+   "element": "火",
+   "weapon": "弓",
+   "region": "枫丹廷",
+   "title": "林尼"
+  },
+  {
+   "name": "雅珂达",
+   "contentId": 507287,
+   "star": "四星",
+   "element": "风",
+   "weapon": "弓",
+   "region": "至冬",
+   "title": "系风攘影 · 雅珂达"
+  },
+  {
+   "name": "行秋",
+   "contentId": 241,
+   "star": "四星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "璃月港",
+   "title": "璃月港飞云商会的二少爷，自幼便以勤奋好学、待人礼貌闻名。不过，即使是如此文雅的少年人，也有着动如脱兔的一面。"
+  },
+  {
+   "name": "绮良良",
+   "contentId": 6594,
+   "star": "四星",
+   "element": "草",
+   "weapon": "单手剑",
+   "region": "稻妻城",
+   "title": "绮良良"
+  },
+  {
+   "name": "恰斯卡",
+   "contentId": 502928,
+   "star": "五星",
+   "element": "风",
+   "weapon": "弓",
+   "region": "纳塔",
+   "title": "巡宇翦定 · 恰斯卡"
+  },
+  {
+   "name": "诺艾尔",
+   "contentId": 111,
+   "star": "四星",
+   "element": "岩",
+   "weapon": "双手剑",
+   "region": "蒙德城",
+   "title": "和蒙德城大多数普通年轻人一样，诺艾尔梦想着成为一名光荣的西风骑士。\n尽管还没有获得骑士资格，她仍以女仆的身份在骑士团里工作，努力学习着骑士的言行礼仪。\n她始终相信，只要坚持努力，总有一天能穿上那副象征荣耀的甲胄。"
+  },
+  {
+   "name": "爱诺",
+   "contentId": 505972,
+   "star": "四星",
+   "element": "水",
+   "weapon": "双手剑",
+   "region": "至冬",
+   "title": "妙械咣咣铛 · 爱诺"
+  },
+  {
+   "name": "叶洛亚",
+   "contentId": 507504,
+   "star": "四星",
+   "element": "岩",
+   "weapon": "长柄武器",
+   "region": "至冬",
+   "title": "魇夜燃芯 · 叶洛亚"
+  },
+  {
+   "name": "塔利雅",
+   "contentId": 505418,
+   "star": "四星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "蒙德城",
+   "title": "颂礼祝祭 · 塔利雅"
+  },
+  {
+   "name": "坎蒂丝",
+   "contentId": 4781,
+   "star": "四星",
+   "element": "水",
+   "weapon": "长柄武器",
+   "region": "须弥城",
+   "title": "坎蒂丝"
+  },
+  {
+   "name": "夏洛蒂",
+   "contentId": 500292,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "法器",
+   "region": "枫丹廷",
+   "title": "夏洛蒂"
+  },
+  {
+   "name": "法尔伽",
+   "contentId": 507995,
+   "star": "五星",
+   "element": "风",
+   "weapon": "双手剑",
+   "region": "蒙德城",
+   "title": "北风骑士 · 法尔伽"
+  },
+  {
+   "name": "优菈",
+   "contentId": 2040,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "双手剑",
+   "region": "蒙德城",
+   "title": "「浪花骑士」优菈，现担任西风骑士团「游击小队」队长一职。作为旧贵族劳伦斯家的末裔，虽然她总是把「复仇」二字挂在嘴边，但时间已经证明，她是一位善良而正直的同僚。"
+  },
+  {
+   "name": "莫娜",
+   "contentId": 1057,
+   "star": "五星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "神秘高傲的少女占星术士，拥有与名号相符的不俗实力。"
+  },
+  {
+   "name": "阿贝多",
+   "contentId": 1360,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "单手剑",
+   "region": "蒙德城",
+   "title": "西风骑士团首席炼金术士兼调查小队队长，被称做「白垩之子」的天才。"
+  },
+  {
+   "name": "可莉",
+   "contentId": 55,
+   "star": "五星",
+   "element": "火",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "西风骑士团，火花骑士！永远伴随闪光与爆炸出现！一一然后在琴团长严厉的目光注视下默默消失。虽然新炸药的配方，很多都是在被关禁闭的时候想出来的……但如果不被关禁闭的话，就更好了。"
+  },
+  {
+   "name": "迪卢克",
+   "contentId": 75,
+   "star": "五星",
+   "element": "火",
+   "weapon": "双手剑",
+   "region": "蒙德城",
+   "title": "身为蒙德城第一富豪， 风度翩翩的迪卢克总是以完美的贵公子形象示人。\n然而他真实的一面，是秉承坚定信念的战士，他那「不惜一切守护蒙德」的意志犹如火焰般炽热，令他能以恐怖的攻势，毫不留情地将一切敌人击溃。"
+  },
+  {
+   "name": "琴",
+   "contentId": 59,
+   "star": "五星",
+   "element": "风",
+   "weapon": "单手剑",
+   "region": "蒙德城",
+   "title": "身为西风骑士团的代理团长，琴一直忠于职守，为人们带来安宁。虽然并非天赋异禀，但通过刻苦训练，如今的她已然能够独当一面。当风魔龙的威胁开始临近，这位可靠的代理团长早已做好了准备，誓要守护蒙德。\n"
+  },
+  {
+   "name": "砂糖",
+   "contentId": 1055,
+   "star": "四星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "对万物充满好奇的炼金术士，「生物炼金」学派的研究者。"
+  },
+  {
+   "name": "那维莱特",
+   "contentId": 500207,
+   "star": "五星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "枫丹廷",
+   "title": "那维莱特"
+  },
+  {
+   "name": "五郎",
+   "contentId": 3275,
+   "star": "四星",
+   "element": "岩",
+   "weapon": "弓",
+   "region": "稻妻城",
+   "title": "五郎"
+  },
+  {
+   "name": "伊法",
+   "contentId": 504977,
+   "star": "四星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "纳塔",
+   "title": "蔚风引灵 · 伊法"
+  },
+  {
+   "name": "赛索斯",
+   "contentId": 501212,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "弓",
+   "region": "须弥城",
+   "title": "沙海来客，慧心慧业"
+  },
+  {
+   "name": "奇偶·男性",
+   "contentId": 506960,
+   "star": "",
+   "element": "",
+   "weapon": "单手剑",
+   "region": "",
+   "title": "笔名「欧科塔维娅」的魔女托付给你和派蒙的人偶，善于探索「千星奇域」中封存的奥秘。"
+  },
+  {
+   "name": "奇偶·女性",
+   "contentId": 506961,
+   "star": "",
+   "element": "",
+   "weapon": "单手剑",
+   "region": "",
+   "title": "笔名「欧科塔维娅」的魔女托付给你和派蒙的人偶，善于探索「千星奇域」中封存的奥秘。"
+  },
+  {
+   "name": "纳西妲",
+   "contentId": 5111,
+   "star": "五星",
+   "element": "草",
+   "weapon": "法器",
+   "region": "须弥城",
+   "title": "纳西妲"
+  },
+  {
+   "name": "妮露",
+   "contentId": 5020,
+   "star": "五星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "须弥城",
+   "title": "妮露"
+  },
+  {
+   "name": "艾尔海森",
+   "contentId": 5865,
+   "star": "五星",
+   "element": "草",
+   "weapon": "单手剑",
+   "region": "须弥城",
+   "title": "艾尔海森"
+  },
+  {
+   "name": "流浪者",
+   "contentId": 5494,
+   "star": "五星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "须弥城",
+   "title": "流浪者"
+  },
+  {
+   "name": "提纳里",
+   "contentId": 4334,
+   "star": "五星",
+   "element": "草",
+   "weapon": "弓",
+   "region": "须弥城",
+   "title": "提纳里"
+  },
+  {
+   "name": "迪希雅",
+   "contentId": 6180,
+   "star": "五星",
+   "element": "火",
+   "weapon": "双手剑",
+   "region": "须弥城",
+   "title": "迪希雅"
+  },
+  {
+   "name": "玛拉妮",
+   "contentId": 501625,
+   "star": "五星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "纳塔",
+   "title": "哗啦啦逐浪客 · 玛拉妮"
+  },
+  {
+   "name": "欧洛伦",
+   "contentId": 502927,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "弓",
+   "region": "纳塔",
+   "title": "深黯的谜烟 · 欧洛伦"
+  },
+  {
+   "name": "伊安珊",
+   "contentId": 504621,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "长柄武器",
+   "region": "纳塔",
+   "title": "熔石百炼 · 伊安珊"
+  },
+  {
+   "name": "瑶瑶",
+   "contentId": 5866,
+   "star": "四星",
+   "element": "草",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "瑶瑶"
+  },
+  {
+   "name": "申鹤",
+   "contentId": 3386,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "申鹤"
+  },
+  {
+   "name": "基尼奇",
+   "contentId": 501624,
+   "star": "五星",
+   "element": "草",
+   "weapon": "双手剑",
+   "region": "纳塔",
+   "title": "回火之狩 · 基尼奇"
+  },
+  {
+   "name": "神里绫华",
+   "contentId": 2123,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "稻妻城",
+   "title": "神里绫华"
+  },
+  {
+   "name": "神里绫人",
+   "contentId": 3875,
+   "star": "五星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "稻妻城",
+   "title": "神里绫人"
+  },
+  {
+   "name": "珐露珊",
+   "contentId": 5493,
+   "star": "四星",
+   "element": "风",
+   "weapon": "弓",
+   "region": "须弥城",
+   "title": "珐露珊"
+  },
+  {
+   "name": "千织",
+   "contentId": 500987,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "单手剑",
+   "region": "枫丹廷",
+   "title": "千红曙染，裁锦缀织"
+  },
+  {
+   "name": "荒泷一斗",
+   "contentId": 3276,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "双手剑",
+   "region": "稻妻城",
+   "title": "荒泷一斗"
+  },
+  {
+   "name": "宵宫",
+   "contentId": 2124,
+   "star": "五星",
+   "element": "火",
+   "weapon": "弓",
+   "region": "稻妻城",
+   "title": "宵宫"
+  },
+  {
+   "name": "琳妮特",
+   "contentId": 6938,
+   "star": "四星",
+   "element": "风",
+   "weapon": "单手剑",
+   "region": "枫丹廷",
+   "title": "琳妮特"
+  },
+  {
+   "name": "九条裟罗",
+   "contentId": 2402,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "弓",
+   "region": "稻妻城",
+   "title": "九条裟罗"
+  },
+  {
+   "name": "托马",
+   "contentId": 2606,
+   "star": "四星",
+   "element": "火",
+   "weapon": "长柄武器",
+   "region": "稻妻城",
+   "title": "托马"
+  },
+  {
+   "name": "莱依拉",
+   "contentId": 5297,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "须弥城",
+   "title": "莱依拉"
+  },
+  {
+   "name": "希诺宁",
+   "contentId": 502306,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "单手剑",
+   "region": "纳塔",
+   "title": "焮火铸魂 · 希诺宁"
+  },
+  {
+   "name": "温迪",
+   "contentId": 57,
+   "star": "五星",
+   "element": "风",
+   "weapon": "弓",
+   "region": "蒙德城",
+   "title": "来路不明的吟游诗人，有时唱一些老掉牙的旧诗，有时又会唱出谁也没听过的新歌。喜欢苹果和热闹的气氛，讨厌奶酪和一切黏糊糊的物质。在引导「风」的元素力时，元素的塑形往往外显为羽毛，因为他很中意看上去轻飘飘的东西。"
+  },
+  {
+   "name": "烟绯",
+   "contentId": 1795,
+   "star": "四星",
+   "element": "火",
+   "weapon": "法器",
+   "region": "璃月港",
+   "title": "烟绯"
+  },
+  {
+   "name": "闲云",
+   "contentId": 500673,
+   "star": "五星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "璃月港",
+   "title": "闲云"
+  },
+  {
+   "name": "北斗",
+   "contentId": 79,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "双手剑",
+   "region": "璃月港",
+   "title": "「南十字」船队头领，在璃月有着相当的声望。有人说她能开山劈海，有人说她善举剑引雷，还有人说，连可怖的冥海巨兽都不是北斗的一合之敌。外人也许会把这些话当做夸张的玩笑，但那些曾与北斗同航的人却会说——「世上若真有什么冥海巨兽，那北斗一定能将它劈作两截。」"
+  },
+  {
+   "name": "瓦雷莎",
+   "contentId": 504570,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "法器",
+   "region": "纳塔",
+   "title": "悠暇豪劲·瓦雷莎"
+  },
+  {
+   "name": "夏沃蕾",
+   "contentId": 500605,
+   "star": "四星",
+   "element": "火",
+   "weapon": "长柄武器",
+   "region": "枫丹廷",
+   "title": "夏沃蕾"
+  },
+  {
+   "name": "嘉明",
+   "contentId": 500672,
+   "star": "四星",
+   "element": "火",
+   "weapon": "双手剑",
+   "region": "璃月港",
+   "title": "嘉明"
+  },
+  {
+   "name": "蓝砚",
+   "contentId": 503614,
+   "star": "四星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "璃月港",
+   "title": "翦玉编春 · 蓝砚"
+  },
+  {
+   "name": "白术",
+   "contentId": 6489,
+   "star": "五星",
+   "element": "草",
+   "weapon": "法器",
+   "region": "璃月港",
+   "title": "白术"
+  },
+  {
+   "name": "刻晴",
+   "contentId": 1058,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "单手剑",
+   "region": "璃月港",
+   "title": "璃月七星中的「玉衡」星。做事干练，雷厉风行，并努力构建璃月的人治之世。"
+  },
+  {
+   "name": "甘雨",
+   "contentId": 1433,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "弓",
+   "region": "璃月港",
+   "title": "月海亭的秘书，体内流淌着仙兽「麒麟」的血脉。喜欢加班。"
+  },
+  {
+   "name": "魈",
+   "contentId": 1498,
+   "star": "五星",
+   "element": "风",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "守护璃月的仙人，「夜叉」。美号「降魔大圣」，妙称「护法夜叉大将」。喜欢吃杏仁豆腐。"
+  },
+  {
+   "name": "达达利亚",
+   "contentId": 1220,
+   "star": "五星",
+   "element": "水",
+   "weapon": "弓",
+   "region": "至冬",
+   "title": "达达利亚"
+  },
+  {
+   "name": "钟离",
+   "contentId": 1290,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "岩神摩拉克斯，另一方面也是往生堂的客卿，知识渊博，通古晓今。"
+  },
+  {
+   "name": "胡桃",
+   "contentId": 1627,
+   "star": "五星",
+   "element": "火",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "往生堂第七十七代堂主，古灵精怪的少女，年纪轻轻就已经主掌璃月的葬仪事务。"
+  },
+  {
+   "name": "卡齐娜",
+   "contentId": 501626,
+   "star": "四星",
+   "element": "岩",
+   "weapon": "长柄武器",
+   "region": "纳塔",
+   "title": "斑金矿朴 · 卡齐娜"
+  },
+  {
+   "name": "枫原万叶",
+   "contentId": 2142,
+   "star": "五星",
+   "element": "风",
+   "weapon": "单手剑",
+   "region": "稻妻城",
+   "title": "枫原万叶"
+  },
+  {
+   "name": "夜兰",
+   "contentId": 4081,
+   "star": "五星",
+   "element": "水",
+   "weapon": "弓",
+   "region": "璃月港",
+   "title": "夜兰"
+  },
+  {
+   "name": "珊瑚宫心海",
+   "contentId": 2403,
+   "star": "五星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "稻妻城",
+   "title": "珊瑚宫心海"
+  },
+  {
+   "name": "菲米尼",
+   "contentId": 7257,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "双手剑",
+   "region": "枫丹廷",
+   "title": "枫丹 菲米尼"
+  },
+  {
+   "name": "罗莎莉亚",
+   "contentId": 1744,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "长柄武器",
+   "region": "蒙德城",
+   "title": "特立独行的蒙德修女，喜欢单独行动，不喜欢加班。"
+  },
+  {
+   "name": "卡维",
+   "contentId": 6490,
+   "star": "四星",
+   "element": "草",
+   "weapon": "双手剑",
+   "region": "须弥城",
+   "title": "卡维"
+  },
+  {
+   "name": "多莉",
+   "contentId": 4736,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "双手剑",
+   "region": "须弥城",
+   "title": "多莉"
+  },
+  {
+   "name": "柯莱",
+   "contentId": 4333,
+   "star": "四星",
+   "element": "草",
+   "weapon": "弓",
+   "region": "须弥城",
+   "title": "柯莱"
+  },
+  {
+   "name": "鹿野院平藏",
+   "contentId": 4197,
+   "star": "四星",
+   "element": "风",
+   "weapon": "法器",
+   "region": "稻妻城",
+   "title": "鹿野院平藏"
+  },
+  {
+   "name": "云堇",
+   "contentId": 3387,
+   "star": "四星",
+   "element": "岩",
+   "weapon": "长柄武器",
+   "region": "璃月港",
+   "title": "云堇"
+  },
+  {
+   "name": "凝光",
+   "contentId": 78,
+   "star": "四星",
+   "element": "岩",
+   "weapon": "法器",
+   "region": "璃月港",
+   "title": "坐拥空中宫殿，有着大量传言的璃月权贵，脸上总是挂着优雅神秘的笑容。作为「璃月七星」中的天权星，她不仅象征着权力与律法，也代表着财富与才智。"
+  },
+  {
+   "name": "久岐忍",
+   "contentId": 4148,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "单手剑",
+   "region": "稻妻城",
+   "title": "久岐忍"
+  },
+  {
+   "name": "早柚",
+   "contentId": 2125,
+   "star": "四星",
+   "element": "风",
+   "weapon": "双手剑",
+   "region": "稻妻城",
+   "title": "早柚"
+  },
+  {
+   "name": "重云",
+   "contentId": 644,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "双手剑",
+   "region": "璃月港",
+   "title": "方士重云以璃月为中心，四处进行驱邪活动。作为驱邪世家继承人，他自幼便有过人的绝技。然而，这种绝技并非学自师门，而是与生俱来的异能——「纯阳之体」。"
+  },
+  {
+   "name": "丽莎",
+   "contentId": 92,
+   "star": "四星",
+   "element": "雷",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "她是钟情于睡眠的知性魔女。作为西风骑土团图书馆的管理员，聪明的丽莎总能以最有效的方式将遇到的问题统统解决。虽然看似慵懒，但处变不惊的她似乎早已将一切尽数掌控。"
+  },
+  {
+   "name": "辛焱",
+   "contentId": 1291,
+   "star": "四星",
+   "element": "火",
+   "weapon": "双手剑",
+   "region": "璃月港",
+   "title": "璃月港唯一的摇滚乐手，以音乐和热情歌颂着对「成见」的反抗。"
+  },
+  {
+   "name": "凯亚",
+   "contentId": 76,
+   "star": "四星",
+   "element": "冰",
+   "weapon": "单手剑",
+   "region": "蒙德城",
+   "title": "在西风骑士团里，凯亚是代理团长最信任的副手。凡是交托于他的任务，总能得到解决。\n在蒙德城中，风趣幽默的他同样深受人们的喜爱，然而这位谈吐不凡的骑士隐约有着什么不为人知的秘密。"
+  },
+  {
+   "name": "芭芭拉",
+   "contentId": 61,
+   "star": "四星",
+   "element": "水",
+   "weapon": "法器",
+   "region": "蒙德城",
+   "title": "既是西风骑士团的祈礼牧师，又是蒙德城的闪耀偶像。对于习惯了传统吟游诗人的蒙德来说，「偶像」是还不习惯的新生事物。但在蒙德，人人都爱芭芭拉。这就是自由之都的自由精神一一对大家投来的喜爱，芭芭拉是这样满怀感激地总结的。"
+  },
+  {
+   "name": "安柏",
+   "contentId": 54,
+   "star": "四星",
+   "element": "火",
+   "weapon": "弓",
+   "region": "蒙德城",
+   "title": "活泼率直的少女，是蒙德城中唯一的侦察骑士。擅长使用风之翼的安柏，连续三年蝉联蒙德城的「飞行冠军」。作为西风骑士团的新星，今天的安柏依然活跃在第一线。"
+  },
+  {
+   "name": "埃洛伊",
+   "contentId": 2415,
+   "star": "五星",
+   "element": "冰",
+   "weapon": "弓",
+   "region": "蒙德城",
+   "title": "埃洛伊"
+  },
+  {
+   "name": "旅行者·火 ",
+   "contentId": 4073,
+   "star": "五星",
+   "element": "火",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·火",
+   "contentId": 4074,
+   "star": "五星",
+   "element": "火",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·水",
+   "contentId": 505505,
+   "star": "五星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·水",
+   "contentId": 505500,
+   "star": "五星",
+   "element": "水",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·草",
+   "contentId": 505498,
+   "star": "五星",
+   "element": "草",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·草",
+   "contentId": 505502,
+   "star": "五星",
+   "element": "草",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·雷",
+   "contentId": 505496,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·雷",
+   "contentId": 505503,
+   "star": "五星",
+   "element": "雷",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·岩",
+   "contentId": 505497,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·岩",
+   "contentId": 505501,
+   "star": "五星",
+   "element": "岩",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·风",
+   "contentId": 505504,
+   "star": "五星",
+   "element": "风",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  },
+  {
+   "name": "旅行者·风",
+   "contentId": 505499,
+   "star": "五星",
+   "element": "风",
+   "weapon": "单手剑",
+   "region": "未知",
+   "title": "「…只要你拥有的高洁与善良不会改变，在新的天地，依然会有最好的伙伴与你同行。此处前方，此刻未来，皆是你的天地。」「欢迎来到世界。」"
+  }
+ ]
+}

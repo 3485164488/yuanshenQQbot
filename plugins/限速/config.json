@@ -1,0 +1,5 @@
+{
+  "limit": 30,
+  "windowSeconds": 60,
+  "maxQueue": 200
+}

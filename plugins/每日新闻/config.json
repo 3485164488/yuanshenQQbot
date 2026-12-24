@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "hour": 10,
+  "minute": 0,
+  "groups": [
+    100000000
+  ],
+  "count": 6,
+  "onlyToday": false,
+  "includeLink": false,
+  "title": "📰 今日国际要闻",
+  "sources": [
+    "https://www.chinanews.com.cn/rss/world.xml",
+    "https://www.chinanews.com.cn/rss/scroll-news.xml"
+  ],
+  "manualCooldownSeconds": 180
+}

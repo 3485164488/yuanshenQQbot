@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1420px;
+    background: #f2f4f8;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #2b2f36;
+  }
+  #container { padding: 26px 26px 30px; }
+
+  .header {
+    background: linear-gradient(120deg, #4a6cf7, #7d5cf6);
+    border-radius: 14px;
+    padding: 20px 26px;
+    color: #fff;
+    margin-bottom: 18px;
+  }
+  .header .title { font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+  .header .sub { font-size: 13px; opacity: .9; margin-top: 8px; }
+
+  .cols { column-count: 3; column-gap: 14px; }
+
+  .card {
+    break-inside: avoid;
+    background: #fff;
+    border-radius: 10px;
+    padding: 12px 14px 10px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(20, 30, 60, .07);
+  }
+  .ptitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #3344bb;
+    border-left: 4px solid #4a6cf7;
+    padding-left: 8px;
+    margin-bottom: 4px;
+    word-break: break-all;
+  }
+  .pdsc {
+    font-size: 11px;
+    color: #8a90a0;
+    padding-left: 12px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+  .row {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    padding: 3px 0;
+    border-bottom: 1px dashed #eef0f5;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .row:last-child { border-bottom: none; }
+  .cmd {
+    flex: 0 0 auto;
+    max-width: 230px;
+    color: #1a1d24;
+    font-weight: 600;
+    word-break: break-all;
+  }
+  .dsc { flex: 1; color: #767c8c; font-size: 12px; word-break: break-all; }
+  .more { font-size: 11px; color: #b0b4c0; padding: 6px 0 0; }
+  .footer {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 13px;
+    color: #9aa0b0;
+  }
+</style>
+</head>
+<body>
+<div id="container">
+  <div class="header">
+    <div class="title">小洛机器人 · 全部指令</div>
+    <div class="sub">共 {{groupCount}} 个插件 · {{cmdCount}} 条指令{{if trimmed}} · 部分插件指令过多仅列前 {{maxPer}} 条{{/if}} · {{time}}</div>
+  </div>
+
+  <div class="cols">
+    {{each groups g}}
+    <div class="card">
+      <div class="ptitle">{{g.plugin}}</div>
+      {{if g.dsc}}<div class="pdsc">{{g.dsc}}</div>{{/if}}
+      {{each g.rules r}}
+      <div class="row">
+        <span class="cmd">{{r.name}}</span>
+        {{if r.dsc}}<span class="dsc">{{r.dsc}}</span>{{/if}}
+      </div>
+      {{/each}}
+      {{if g.more}}<div class="more">… 另有 {{g.more}} 条指令未列出</div>{{/if}}
+    </div>
+    {{/each}}
+  </div>
+
+  <div class="footer">发 #帮助 查看单个插件的详细用法</div>
+</div>
+</body>
+</html>
